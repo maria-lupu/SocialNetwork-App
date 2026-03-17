@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.config.MainController"
+      alignment="TOP_CENTER" spacing="10.0">
+
+    <Label text="Filtrare după Tipul de Rata:" />
+
+    <ComboBox fx:id="tipRataComboBox"
+              promptText="Toate Tipurile"
+              onAction="#handleFilterByTip" />
+
+    <TableView fx:id="rateTableView" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+
+            <TableColumn fx:id="numeColumn" text="Nume Utilizator" prefWidth="200"/>
+
+            <TableColumn fx:id="tipColumn" text="Tip Rata" prefWidth="150"/>
+
+            <TableColumn fx:id="speedColumn" text="Viteza (Speed)" prefWidth="150"/>
+
+            <TableColumn fx:id="enduranceColumn" text="Endurance" prefWidth="150"/>
+
+        </columns>
+    </TableView>
+</VBox>
